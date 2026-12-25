@@ -1,0 +1,2 @@
+Run from the project root: python run_all.py
+Generated model metrics and prediction output are saved in outputs/.
